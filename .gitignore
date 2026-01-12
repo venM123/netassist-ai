@@ -1,0 +1,4 @@
+.venv
+.env
+netassist.db
+__pycache__/

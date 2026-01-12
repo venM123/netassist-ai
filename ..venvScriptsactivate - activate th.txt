@@ -1,0 +1,9 @@
+.\.venv\Scripts\activate - activate the env
+uvicorn app.main:app --reload - command to load the project
+
+
+
+OSPF adjacency between two routers is stuck in EXSTART.
+This is a production link.
+No recent configuration changes.
+Both routers can ping each other.

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <title>NetAssist AI (MVP)</title>
+        <link rel="stylsheet" href="styles.css" />
+    </head>
+
+    <body>
+        <main class="container">
+            <h1>NetAssist AI</h1>
+            <p class="subtitle"> AI Network Troubleshooting Assistant (MVP)</p>
+
+            <label> Vendor/ OS</label>
+            <select id="vendor">
+                <option>Generic</option>
+                <option>CISCO IOS-XE</option>
+                <option>CISCO NX-OS</option>
+                <option>Juniper JunOS</option>
+                <option>Fortinet FortiOS</option>
+                <option>Aruba</option>
+            </select>
+
+            <label>Past the Issue / logs / symptoms</label>
+            <textarea id="issue" placeholder="Example: BGP neighbor flaps every 5 minutes on Juniper MX..."></textarea>
+            <button id="analyzeBtn">Analyze</button>
+
+            <section class="outputWrap">
+                <div class="outputHeader">
+                    <h2>Result</h2>
+                    <span id="status"></span>
+                </div>
+                <pre id="output"></pre>
+            </section>
+        </main>
+        <script src="app.js"></script>
+    </body>
+
+</html>
